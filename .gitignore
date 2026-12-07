@@ -1,0 +1,3 @@
+# Face photos and recognition data
+doorbell/persons/*
+!doorbell/persons/.gitkeep
